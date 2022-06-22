@@ -3,6 +3,8 @@
 get the data and print
 '''
 
+import utils.transport
+import utils.session
 import requests
 from sys import argv
 
